@@ -2,7 +2,7 @@ import { type Metadata } from 'next'
 
 import LegalLayout from '@/components/legal/LegalLayout'
 
-const CONTACT_EMAIL = 'contact@simplemart.dev'
+const CONTACT_EMAIL = 'support@hmverge.work'
 const LAST_UPDATED = 'July 16, 2026'
 
 export const metadata: Metadata = {
